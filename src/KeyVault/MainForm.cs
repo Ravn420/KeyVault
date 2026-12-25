@@ -29,6 +29,7 @@ public sealed class MainForm : Form
         Height = 600;
         MinimumSize = new Size(850, 450);
         StartPosition = FormStartPosition.CenterScreen;
+        WindowCaptureProtection.Apply(this);
         BuildLayout();
         Load += (_, _) => LoadEntries();
     }
