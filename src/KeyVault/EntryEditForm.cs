@@ -2,6 +2,7 @@ using System;
 using System.Drawing;
 using System.Windows.Forms;
 using KeyVault.Models;
+using KeyVault.Services;
 
 namespace KeyVault;
 
@@ -23,6 +24,7 @@ public sealed class EntryEditForm : Form
         MaximizeBox = false;
         MinimizeBox = false;
         StartPosition = FormStartPosition.CenterParent;
+        WindowCaptureProtection.Apply(this);
 
         var layout = new TableLayoutPanel
         {
